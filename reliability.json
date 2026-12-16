@@ -1,6 +1,6 @@
 {
   "schema": "selat-reliability/v1",
-  "generatedAt": "2026-12-16T16:58:27.476Z",
+  "generatedAt": "2026-12-16T23:55:11.413Z",
   "method": "selat-pay --probe-only (free live-402 quote; no paid call)",
   "router": "https://router.selat.ai",
   "summary": {
@@ -14,7 +14,7 @@
       "name": "account-intel",
       "rail": "mixed",
       "status": "ok",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
       "steps": [
         {
           "label": "X/Twitter profile — SELAT Twitter API (x402 via Circle Gateway)",
@@ -26,7 +26,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 704,
+          "latencyMs": 1044,
           "error": null
         },
         {
@@ -39,7 +39,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 468,
+          "latencyMs": 550,
           "error": null
         },
         {
@@ -52,7 +52,7 @@
           "reachable": true,
           "livePriceUsd": 0.00188,
           "withinCap": true,
-          "latencyMs": 865,
+          "latencyMs": 1123,
           "error": null
         },
         {
@@ -65,7 +65,7 @@
           "reachable": true,
           "livePriceUsd": 0.035,
           "withinCap": true,
-          "latencyMs": 900,
+          "latencyMs": 964,
           "error": null
         },
         {
@@ -78,7 +78,7 @@
           "reachable": true,
           "livePriceUsd": 0.007,
           "withinCap": true,
-          "latencyMs": 580,
+          "latencyMs": 516,
           "error": null
         },
         {
@@ -91,7 +91,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 528,
+          "latencyMs": 568,
           "error": null
         }
       ]
@@ -100,7 +100,7 @@
       "name": "api-failure-monitor",
       "rail": "routed",
       "status": "down",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
       "steps": [
         {
           "label": "probe endpoint — selat-pay --probe-only circuit-breaker check",
@@ -121,7 +121,7 @@
       "name": "comprehensive-enrichment",
       "rail": "MPP on Tempo",
       "status": "degraded",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
       "steps": [
         {
           "label": "person deep search — Clado search (MPP on Tempo)",
@@ -133,7 +133,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 862,
+          "latencyMs": 710,
           "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/search"
         },
         {
@@ -146,7 +146,7 @@
           "reachable": true,
           "livePriceUsd": 0.038,
           "withinCap": true,
-          "latencyMs": 910,
+          "latencyMs": 905,
           "error": null
         },
         {
@@ -159,7 +159,7 @@
           "reachable": true,
           "livePriceUsd": 0.013,
           "withinCap": true,
-          "latencyMs": 872,
+          "latencyMs": 912,
           "error": null
         },
         {
@@ -172,7 +172,7 @@
           "reachable": true,
           "livePriceUsd": 0.013,
           "withinCap": true,
-          "latencyMs": 726,
+          "latencyMs": 736,
           "error": null
         },
         {
@@ -185,7 +185,7 @@
           "reachable": true,
           "livePriceUsd": 0.008,
           "withinCap": true,
-          "latencyMs": 702,
+          "latencyMs": 739,
           "error": null
         },
         {
@@ -198,7 +198,7 @@
           "reachable": true,
           "livePriceUsd": 0.043,
           "withinCap": true,
-          "latencyMs": 899,
+          "latencyMs": 847,
           "error": null
         },
         {
@@ -211,7 +211,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 622,
+          "latencyMs": 861,
           "error": "no x402 or MPP challenge detected at https://exa.mpp.tempo.xyz/search"
         },
         {
@@ -224,7 +224,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 888,
+          "latencyMs": 660,
           "error": "no x402 or MPP challenge detected at https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup"
         },
         {
@@ -237,7 +237,7 @@
           "reachable": true,
           "livePriceUsd": 0.013,
           "withinCap": true,
-          "latencyMs": 783,
+          "latencyMs": 696,
           "error": null
         },
         {
@@ -250,7 +250,7 @@
           "reachable": true,
           "livePriceUsd": 0.035,
           "withinCap": true,
-          "latencyMs": 927,
+          "latencyMs": 842,
           "error": null
         },
         {
@@ -263,7 +263,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 568,
+          "latencyMs": 709,
           "error": "no x402 or MPP challenge detected at https://firecrawl.mpp.tempo.xyz/v1/extract"
         },
         {
@@ -276,7 +276,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 528,
+          "latencyMs": 753,
           "error": "no x402 or MPP challenge detected at https://exa.mpp.tempo.xyz/findSimilar"
         },
         {
@@ -289,7 +289,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 553,
+          "latencyMs": 742,
           "error": "no x402 or MPP challenge detected at https://exa.mpp.tempo.xyz/search"
         }
       ]
@@ -298,857 +298,10 @@
       "name": "email-campaign",
       "rail": "MPP on Tempo",
       "status": "degraded",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
       "steps": [
         {
           "label": "emails by domain — Hunter (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 1,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/domain-search",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.013,
-          "withinCap": true,
-          "latencyMs": 714,
-          "error": null
-        },
-        {
-          "label": "find person email — Hunter (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.15,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.013,
-          "withinCap": true,
-          "latencyMs": 701,
-          "error": null
-        },
-        {
-          "label": "verify deliverability — Hunter (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.008,
-          "withinCap": true,
-          "latencyMs": 717,
-          "error": null
-        },
-        {
-          "label": "bounce check — Hunter (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.008,
-          "withinCap": true,
-          "latencyMs": 724,
-          "error": null
-        },
-        {
-          "label": "enrich lead — Apollo (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.038,
-          "withinCap": true,
-          "latencyMs": 869,
-          "error": null
-        },
-        {
-          "label": "company context — Abstract Company Enrichment (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 814,
-          "error": "no x402 or MPP challenge detected at https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup"
-        }
-      ]
-    },
-    {
-      "name": "enrich-waterfall",
-      "rail": "mixed",
-      "status": "degraded",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
-      "steps": [
-        {
-          "label": "person resolve — Apollo people enrichment (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.038,
-          "withinCap": true,
-          "latencyMs": 714,
-          "error": null
-        },
-        {
-          "label": "person resolve by email — Hunter email enrichment (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.15,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.013,
-          "withinCap": true,
-          "latencyMs": 732,
-          "error": null
-        },
-        {
-          "label": "person resolve by LinkedIn URL — Clado LinkedIn profile (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.15,
-          "url": "https://clado.mpp.paywithlocus.com/clado/linkedin-profile",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 824,
-          "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/linkedin-profile"
-        },
-        {
-          "label": "person+company resolve by email — Hunter combined enrichment (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.25,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/combined-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.023,
-          "withinCap": true,
-          "latencyMs": 712,
-          "error": null
-        },
-        {
-          "label": "company anchor (no domain) — Apollo org search by name (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://apollo.mpp.paywithlocus.com/apollo/org-search",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.038,
-          "withinCap": true,
-          "latencyMs": 711,
-          "error": null
-        },
-        {
-          "label": "company anchor — Abstract Company Enrichment lookup by domain (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 786,
-          "error": "no x402 or MPP challenge detected at https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup"
-        },
-        {
-          "label": "company anchor + tech + headcount — Apollo org enrichment by domain (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://apollo.mpp.paywithlocus.com/apollo/org-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.038,
-          "withinCap": true,
-          "latencyMs": 707,
-          "error": null
-        },
-        {
-          "label": "company anchor — Hunter company enrichment by domain (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.15,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.013,
-          "withinCap": true,
-          "latencyMs": 722,
-          "error": null
-        },
-        {
-          "label": "email find by name — Hunter email-finder (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.15,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.013,
-          "withinCap": true,
-          "latencyMs": 707,
-          "error": null
-        },
-        {
-          "label": "X/Twitter profile — SELAT user info (x402 via Circle Gateway)",
-          "rail": "x402 via Circle Gateway",
-          "method": "GET",
-          "maxAmount": 0.1,
-          "url": "https://catalog.selat.ai/twitter/user/info?userName=John%20Doe",
-          "mode": "direct",
-          "reachable": true,
-          "livePriceUsd": 0.001,
-          "withinCap": true,
-          "latencyMs": 480,
-          "error": null
-        },
-        {
-          "label": "LinkedIn person/company posts — Clado scrape (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.25,
-          "url": "https://clado.mpp.paywithlocus.com/clado/scrape",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 818,
-          "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/scrape"
-        },
-        {
-          "label": "Instagram profile — StableSocial (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.75,
-          "url": "https://stablesocial.dev/api/instagram/profile",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.06,
-          "withinCap": true,
-          "latencyMs": 761,
-          "error": null
-        },
-        {
-          "label": "TikTok profile — StableSocial (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.75,
-          "url": "https://stablesocial.dev/api/tiktok/profile",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.06,
-          "withinCap": true,
-          "latencyMs": 735,
-          "error": null
-        },
-        {
-          "label": "job openings / hiring signals — Apollo job postings by org id (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://apollo.mpp.paywithlocus.com/apollo/job-postings",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.038,
-          "withinCap": true,
-          "latencyMs": 883,
-          "error": null
-        },
-        {
-          "label": "news events — Brave news search for company (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.4,
-          "url": "https://brave.mpp.paywithlocus.com/brave/news-search",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.035,
-          "withinCap": true,
-          "latencyMs": 818,
-          "error": null
-        },
-        {
-          "label": "financing events — Brave news search for funding rounds (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.4,
-          "url": "https://brave.mpp.paywithlocus.com/brave/news-search",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.035,
-          "withinCap": true,
-          "latencyMs": 720,
-          "error": null
-        },
-        {
-          "label": "business connections / KG record — Diffbot Knowledge Graph enhance (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.4,
-          "url": "https://diffbot-kg.mpp.paywithlocus.com/diffbot-kg/enhance",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.035,
-          "withinCap": true,
-          "latencyMs": 824,
-          "error": null
-        },
-        {
-          "label": "contact reveal (email + phone) from LinkedIn — Clado contacts (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.5,
-          "url": "https://clado.mpp.paywithlocus.com/clado/contacts",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.043,
-          "withinCap": true,
-          "latencyMs": 867,
-          "error": null
-        },
-        {
-          "label": "person search by handle / natural language — Clado search (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 1,
-          "url": "https://clado.mpp.paywithlocus.com/clado/search",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 826,
-          "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/search"
-        },
-        {
-          "label": "email verify — Hunter email-verifier (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.008,
-          "withinCap": true,
-          "latencyMs": 837,
-          "error": null
-        }
-      ]
-    },
-    {
-      "name": "financial-intel",
-      "rail": "mixed",
-      "status": "degraded",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
-      "steps": [
-        {
-          "label": "spot price — Alchemy (x402 via Circle Gateway)",
-          "rail": "x402 via Circle Gateway",
-          "method": "GET",
-          "maxAmount": 0.01,
-          "url": "https://x402.alchemy.com/prices/v1/tokens/by-symbol?symbols=ETH",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 505,
-          "error": "no x402 or MPP challenge detected at https://x402.alchemy.com/prices/v1/tokens/by-symbol?symbols=ETH"
-        },
-        {
-          "label": "token market data — CoinGecko coins-markets (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://coingecko.mpp.paywithlocus.com/coingecko/coins-markets",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.06,
-          "withinCap": true,
-          "latencyMs": 974,
-          "error": null
-        },
-        {
-          "label": "equities / macro quote — Alpha Vantage global-quote (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.05,
-          "url": "https://alphavantage.mpp.paywithlocus.com/alphavantage/global-quote",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.008,
-          "withinCap": true,
-          "latencyMs": 914,
-          "error": null
-        },
-        {
-          "label": "on-chain smart-money holdings — Nansen (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://api.nansen.ai/api/v1/smart-money/holdings",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.05,
-          "withinCap": true,
-          "latencyMs": 842,
-          "error": null
-        },
-        {
-          "label": "fundamentals / funding rounds — Messari (x402 on Base)",
-          "rail": "x402 on Base",
-          "method": "GET",
-          "maxAmount": 0.25,
-          "url": "https://api.messari.io/funding/v1/rounds",
-          "mode": "routed-x402",
-          "reachable": true,
-          "livePriceUsd": 0.15,
-          "withinCap": true,
-          "latencyMs": 942,
-          "error": null
-        },
-        {
-          "label": "market news / context — Exa search (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.05,
-          "url": "https://api.exa.ai/search",
-          "mode": "direct",
-          "reachable": true,
-          "livePriceUsd": 0.007,
-          "withinCap": true,
-          "latencyMs": 583,
-          "error": null
-        }
-      ]
-    },
-    {
-      "name": "find-twitter-influencers",
-      "rail": "mixed",
-      "status": "degraded",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
-      "steps": [
-        {
-          "label": "resolve company by name — Apollo org search (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://apollo.mpp.paywithlocus.com/apollo/org-search",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.038,
-          "withinCap": true,
-          "latencyMs": 819,
-          "error": null
-        },
-        {
-          "label": "resolve company by domain — Abstract Company Enrichment (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 799,
-          "error": "no x402 or MPP challenge detected at https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup"
-        },
-        {
-          "label": "discover curated influencer listicles — Exa search (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://exa.mpp.tempo.xyz/search",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 545,
-          "error": "no x402 or MPP challenge detected at https://exa.mpp.tempo.xyz/search"
-        },
-        {
-          "label": "expand from a strong listicle — Exa findSimilar (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://exa.mpp.tempo.xyz/findSimilar",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 536,
-          "error": "no x402 or MPP challenge detected at https://exa.mpp.tempo.xyz/findSimilar"
-        },
-        {
-          "label": "fetch Twitter profile + counts — SELAT Twitter API (x402 via Circle Gateway)",
-          "rail": "x402 via Circle Gateway",
-          "method": "GET",
-          "maxAmount": 0.1,
-          "url": "https://catalog.selat.ai/twitter/user/info?userName=examplehandle",
-          "mode": "direct",
-          "reachable": true,
-          "livePriceUsd": 0.001,
-          "withinCap": true,
-          "latencyMs": 487,
-          "error": null
-        },
-        {
-          "label": "fetch top tweets + engagement — SELAT Twitter API (x402 via Circle Gateway)",
-          "rail": "x402 via Circle Gateway",
-          "method": "GET",
-          "maxAmount": 0.1,
-          "url": "https://catalog.selat.ai/twitter/user/last_tweets?userName=examplehandle",
-          "mode": "direct",
-          "reachable": true,
-          "livePriceUsd": 0.001,
-          "withinCap": true,
-          "latencyMs": 470,
-          "error": null
-        },
-        {
-          "label": "find email by name + domain — Hunter email-finder (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.15,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.013,
-          "withinCap": true,
-          "latencyMs": 823,
-          "error": null
-        },
-        {
-          "label": "LinkedIn-to-contact (email + phone) — Clado contacts (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.5,
-          "url": "https://clado.mpp.paywithlocus.com/clado/contacts",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.043,
-          "withinCap": true,
-          "latencyMs": 816,
-          "error": null
-        }
-      ]
-    },
-    {
-      "name": "gtm-enrichment-deep",
-      "rail": "MPP on Tempo",
-      "status": "ok",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
-      "steps": [
-        {
-          "label": "enrich person — Apollo (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.038,
-          "withinCap": true,
-          "latencyMs": 808,
-          "error": null
-        },
-        {
-          "label": "enrich company — Hunter (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.15,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.013,
-          "withinCap": true,
-          "latencyMs": 715,
-          "error": null
-        },
-        {
-          "label": "fallback org enrich — Apollo (MPP on Tempo) — run only if Hunter returned no funding data",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://apollo.mpp.paywithlocus.com/apollo/org-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.038,
-          "withinCap": true,
-          "latencyMs": 702,
-          "error": null
-        }
-      ]
-    },
-    {
-      "name": "gtm-enrichment-smart",
-      "rail": "mixed",
-      "status": "degraded",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
-      "steps": [
-        {
-          "label": "person enrich — Apollo people-enrichment (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.038,
-          "withinCap": true,
-          "latencyMs": 725,
-          "error": null
-        },
-        {
-          "label": "person + company combined — Hunter combined-enrichment (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.25,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/combined-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.023,
-          "withinCap": true,
-          "latencyMs": 727,
-          "error": null
-        },
-        {
-          "label": "email deliverability — Hunter email-verifier (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.008,
-          "withinCap": true,
-          "latencyMs": 722,
-          "error": null
-        },
-        {
-          "label": "company brand — Abstract Company Enrichment lookup (MPP on Tempo; skip for free email)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 814,
-          "error": "no x402 or MPP challenge detected at https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup"
-        },
-        {
-          "label": "company gap-fill — Apollo org-enrichment (MPP on Tempo; only if funding missing)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://apollo.mpp.paywithlocus.com/apollo/org-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.038,
-          "withinCap": true,
-          "latencyMs": 777,
-          "error": null
-        },
-        {
-          "label": "person tie-breaker — Hunter email-enrichment (MPP on Tempo; only if sources conflict)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.15,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.013,
-          "withinCap": true,
-          "latencyMs": 726,
-          "error": null
-        },
-        {
-          "label": "company fallback — Hunter company-enrichment (MPP on Tempo; only if major gaps + >500 employees)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.15,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.013,
-          "withinCap": true,
-          "latencyMs": 715,
-          "error": null
-        },
-        {
-          "label": "social proof — SELAT Twitter user-info API (x402 via Circle Gateway; only if Twitter handle found)",
-          "rail": "x402 via Circle Gateway",
-          "method": "GET",
-          "maxAmount": 0.1,
-          "url": "https://catalog.selat.ai/twitter/user/info?userName=elonmusk",
-          "mode": "direct",
-          "reachable": true,
-          "livePriceUsd": 0.001,
-          "withinCap": true,
-          "latencyMs": 470,
-          "error": null
-        }
-      ]
-    },
-    {
-      "name": "lead-enrichment",
-      "rail": "MPP on Tempo",
-      "status": "ok",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
-      "steps": [
-        {
-          "label": "find email — Hunter Email Finder (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.15,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.013,
-          "withinCap": true,
-          "latencyMs": 704,
-          "error": null
-        },
-        {
-          "label": "verify email — Hunter Email Verifier (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.008,
-          "withinCap": true,
-          "latencyMs": 689,
-          "error": null
-        },
-        {
-          "label": "enrich lead — Apollo People Enrichment (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.1,
-          "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.038,
-          "withinCap": true,
-          "latencyMs": 704,
-          "error": null
-        },
-        {
-          "label": "find phone — Clado Contacts (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.5,
-          "url": "https://clado.mpp.paywithlocus.com/clado/contacts",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.043,
-          "withinCap": true,
-          "latencyMs": 830,
-          "error": null
-        },
-        {
-          "label": "enrich company — Hunter Company Enrichment (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.15,
-          "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.013,
-          "withinCap": true,
-          "latencyMs": 717,
-          "error": null
-        }
-      ]
-    },
-    {
-      "name": "perplexity-search",
-      "rail": "routed",
-      "status": "ok",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
-      "steps": [
-        {
-          "label": "web search — Perplexity /search (routed x402 via SELAT Router)",
-          "rail": "routed",
-          "method": "POST",
-          "maxAmount": 0.03,
-          "url": "https://pplx.x402.paysponge.com/search",
-          "mode": "routed-x402",
-          "reachable": true,
-          "livePriceUsd": 0.01,
-          "withinCap": true,
-          "latencyMs": 1358,
-          "error": null
-        }
-      ]
-    },
-    {
-      "name": "person-lookup",
-      "rail": "MPP on Tempo",
-      "status": "down",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
-      "steps": [
-        {
-          "label": "person search — Clado (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 1,
-          "url": "https://clado.mpp.paywithlocus.com/clado/search",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 813,
-          "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/search"
-        }
-      ]
-    },
-    {
-      "name": "recent-funding-rounds",
-      "rail": "MPP on Tempo",
-      "status": "ok",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
-      "steps": [
-        {
-          "label": "recent funding-round news — Brave Search (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.4,
-          "url": "https://brave.mpp.paywithlocus.com/brave/news-search",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.035,
-          "withinCap": true,
-          "latencyMs": 818,
-          "error": null
-        }
-      ]
-    },
-    {
-      "name": "sales-prospecting",
-      "rail": "MPP on Tempo",
-      "status": "degraded",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
-      "steps": [
-        {
-          "label": "all emails for domain — Hunter domain search (MPP on Tempo)",
           "rail": "MPP on Tempo",
           "method": "POST",
           "maxAmount": 1,
@@ -1161,7 +314,7 @@
           "error": null
         },
         {
-          "label": "find specific contact email — Hunter email finder (MPP on Tempo)",
+          "label": "find person email — Hunter (MPP on Tempo)",
           "rail": "MPP on Tempo",
           "method": "POST",
           "maxAmount": 0.15,
@@ -1170,11 +323,11 @@
           "reachable": true,
           "livePriceUsd": 0.013,
           "withinCap": true,
-          "latencyMs": 714,
+          "latencyMs": 709,
           "error": null
         },
         {
-          "label": "verify email deliverability — Hunter email verifier (MPP on Tempo)",
+          "label": "verify deliverability — Hunter (MPP on Tempo)",
           "rail": "MPP on Tempo",
           "method": "POST",
           "maxAmount": 0.1,
@@ -1183,11 +336,37 @@
           "reachable": true,
           "livePriceUsd": 0.008,
           "withinCap": true,
-          "latencyMs": 707,
+          "latencyMs": 706,
           "error": null
         },
         {
-          "label": "enrich with company data — Abstract Company Enrichment lookup (MPP on Tempo)",
+          "label": "bounce check — Hunter (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.008,
+          "withinCap": true,
+          "latencyMs": 705,
+          "error": null
+        },
+        {
+          "label": "enrich lead — Apollo (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.038,
+          "withinCap": true,
+          "latencyMs": 826,
+          "error": null
+        },
+        {
+          "label": "company context — Abstract Company Enrichment (MPP on Tempo)",
           "rail": "MPP on Tempo",
           "method": "POST",
           "maxAmount": 0.1,
@@ -1196,58 +375,45 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 798,
+          "latencyMs": 602,
           "error": "no x402 or MPP challenge detected at https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup"
         }
       ]
     },
     {
-      "name": "scrapecreators",
+      "name": "enrich-waterfall",
       "rail": "mixed",
       "status": "degraded",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
       "steps": [
         {
-          "label": "X/Twitter profile — SELAT Twitter API (x402 via Circle Gateway)",
-          "rail": "x402 via Circle Gateway",
-          "method": "GET",
+          "label": "person resolve — Apollo people enrichment (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
           "maxAmount": 0.1,
-          "url": "https://catalog.selat.ai/twitter/user/info?userName=openai",
-          "mode": "direct",
+          "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
+          "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.001,
+          "livePriceUsd": 0.038,
           "withinCap": true,
-          "latencyMs": 624,
+          "latencyMs": 711,
           "error": null
         },
         {
-          "label": "X/Twitter user tweets — SELAT Twitter API (x402 via Circle Gateway)",
-          "rail": "x402 via Circle Gateway",
-          "method": "GET",
-          "maxAmount": 0.1,
-          "url": "https://catalog.selat.ai/twitter/user/last_tweets?userName=openai",
-          "mode": "direct",
+          "label": "person resolve by email — Hunter email enrichment (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.15,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-enrichment",
+          "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.001,
+          "livePriceUsd": 0.013,
           "withinCap": true,
-          "latencyMs": 463,
+          "latencyMs": 734,
           "error": null
         },
         {
-          "label": "X/Twitter tweet details — SELAT Twitter API (x402 via Circle Gateway)",
-          "rail": "x402 via Circle Gateway",
-          "method": "GET",
-          "maxAmount": 0.1,
-          "url": "https://catalog.selat.ai/twitter/tweets?tweet_ids=1234567890123456789",
-          "mode": "direct",
-          "reachable": true,
-          "livePriceUsd": 0.001,
-          "withinCap": true,
-          "latencyMs": 453,
-          "error": null
-        },
-        {
-          "label": "LinkedIn profile — Clado (MPP on Tempo)",
+          "label": "person resolve by LinkedIn URL — Clado LinkedIn profile (MPP on Tempo)",
           "rail": "MPP on Tempo",
           "method": "POST",
           "maxAmount": 0.15,
@@ -1256,24 +422,102 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 813,
+          "latencyMs": 745,
           "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/linkedin-profile"
         },
         {
-          "label": "LinkedIn post — Clado scrape (MPP on Tempo)",
+          "label": "person+company resolve by email — Hunter combined enrichment (MPP on Tempo)",
           "rail": "MPP on Tempo",
           "method": "POST",
           "maxAmount": 0.25,
-          "url": "https://clado.mpp.paywithlocus.com/clado/scrape",
-          "mode": null,
-          "reachable": false,
-          "livePriceUsd": null,
-          "withinCap": false,
-          "latencyMs": 819,
-          "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/scrape"
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/combined-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.023,
+          "withinCap": true,
+          "latencyMs": 765,
+          "error": null
         },
         {
-          "label": "LinkedIn company page — Clado scrape (MPP on Tempo)",
+          "label": "company anchor (no domain) — Apollo org search by name (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://apollo.mpp.paywithlocus.com/apollo/org-search",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.038,
+          "withinCap": true,
+          "latencyMs": 738,
+          "error": null
+        },
+        {
+          "label": "company anchor — Abstract Company Enrichment lookup by domain (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 594,
+          "error": "no x402 or MPP challenge detected at https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup"
+        },
+        {
+          "label": "company anchor + tech + headcount — Apollo org enrichment by domain (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://apollo.mpp.paywithlocus.com/apollo/org-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.038,
+          "withinCap": true,
+          "latencyMs": 794,
+          "error": null
+        },
+        {
+          "label": "company anchor — Hunter company enrichment by domain (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.15,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.013,
+          "withinCap": true,
+          "latencyMs": 681,
+          "error": null
+        },
+        {
+          "label": "email find by name — Hunter email-finder (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.15,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.013,
+          "withinCap": true,
+          "latencyMs": 717,
+          "error": null
+        },
+        {
+          "label": "X/Twitter profile — SELAT user info (x402 via Circle Gateway)",
+          "rail": "x402 via Circle Gateway",
+          "method": "GET",
+          "maxAmount": 0.1,
+          "url": "https://catalog.selat.ai/twitter/user/info?userName=John%20Doe",
+          "mode": "direct",
+          "reachable": true,
+          "livePriceUsd": 0.001,
+          "withinCap": true,
+          "latencyMs": 594,
+          "error": null
+        },
+        {
+          "label": "LinkedIn person/company posts — Clado scrape (MPP on Tempo)",
           "rail": "MPP on Tempo",
           "method": "POST",
           "maxAmount": 0.25,
@@ -1282,7 +526,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 912,
+          "latencyMs": 601,
           "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/scrape"
         },
         {
@@ -1295,33 +539,7 @@
           "reachable": true,
           "livePriceUsd": 0.06,
           "withinCap": true,
-          "latencyMs": 839,
-          "error": null
-        },
-        {
-          "label": "Instagram profile by handle — StableSocial (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.75,
-          "url": "https://stablesocial.dev/api/instagram/profile",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.06,
-          "withinCap": true,
-          "latencyMs": 731,
-          "error": null
-        },
-        {
-          "label": "Instagram recent posts — StableSocial (MPP on Tempo)",
-          "rail": "MPP on Tempo",
-          "method": "POST",
-          "maxAmount": 0.75,
-          "url": "https://stablesocial.dev/api/instagram/posts",
-          "mode": "routed-mpp",
-          "reachable": true,
-          "livePriceUsd": 0.06,
-          "withinCap": true,
-          "latencyMs": 700,
+          "latencyMs": 1035,
           "error": null
         },
         {
@@ -1334,7 +552,789 @@
           "reachable": true,
           "livePriceUsd": 0.06,
           "withinCap": true,
-          "latencyMs": 764,
+          "latencyMs": 854,
+          "error": null
+        },
+        {
+          "label": "job openings / hiring signals — Apollo job postings by org id (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://apollo.mpp.paywithlocus.com/apollo/job-postings",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.038,
+          "withinCap": true,
+          "latencyMs": 804,
+          "error": null
+        },
+        {
+          "label": "news events — Brave news search for company (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.4,
+          "url": "https://brave.mpp.paywithlocus.com/brave/news-search",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.035,
+          "withinCap": true,
+          "latencyMs": 802,
+          "error": null
+        },
+        {
+          "label": "financing events — Brave news search for funding rounds (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.4,
+          "url": "https://brave.mpp.paywithlocus.com/brave/news-search",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.035,
+          "withinCap": true,
+          "latencyMs": 700,
+          "error": null
+        },
+        {
+          "label": "business connections / KG record — Diffbot Knowledge Graph enhance (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.4,
+          "url": "https://diffbot-kg.mpp.paywithlocus.com/diffbot-kg/enhance",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.035,
+          "withinCap": true,
+          "latencyMs": 815,
+          "error": null
+        },
+        {
+          "label": "contact reveal (email + phone) from LinkedIn — Clado contacts (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.5,
+          "url": "https://clado.mpp.paywithlocus.com/clado/contacts",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.043,
+          "withinCap": true,
+          "latencyMs": 797,
+          "error": null
+        },
+        {
+          "label": "person search by handle / natural language — Clado search (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 1,
+          "url": "https://clado.mpp.paywithlocus.com/clado/search",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 598,
+          "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/search"
+        },
+        {
+          "label": "email verify — Hunter email-verifier (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.008,
+          "withinCap": true,
+          "latencyMs": 808,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "financial-intel",
+      "rail": "mixed",
+      "status": "degraded",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
+      "steps": [
+        {
+          "label": "spot price — Alchemy (x402 via Circle Gateway)",
+          "rail": "x402 via Circle Gateway",
+          "method": "GET",
+          "maxAmount": 0.01,
+          "url": "https://x402.alchemy.com/prices/v1/tokens/by-symbol?symbols=ETH",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 520,
+          "error": "no x402 or MPP challenge detected at https://x402.alchemy.com/prices/v1/tokens/by-symbol?symbols=ETH"
+        },
+        {
+          "label": "token market data — CoinGecko coins-markets (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://coingecko.mpp.paywithlocus.com/coingecko/coins-markets",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.06,
+          "withinCap": true,
+          "latencyMs": 812,
+          "error": null
+        },
+        {
+          "label": "equities / macro quote — Alpha Vantage global-quote (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.05,
+          "url": "https://alphavantage.mpp.paywithlocus.com/alphavantage/global-quote",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.008,
+          "withinCap": true,
+          "latencyMs": 856,
+          "error": null
+        },
+        {
+          "label": "on-chain smart-money holdings — Nansen (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://api.nansen.ai/api/v1/smart-money/holdings",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.05,
+          "withinCap": true,
+          "latencyMs": 1012,
+          "error": null
+        },
+        {
+          "label": "fundamentals / funding rounds — Messari (x402 on Base)",
+          "rail": "x402 on Base",
+          "method": "GET",
+          "maxAmount": 0.25,
+          "url": "https://api.messari.io/funding/v1/rounds",
+          "mode": "routed-x402",
+          "reachable": true,
+          "livePriceUsd": 0.15,
+          "withinCap": true,
+          "latencyMs": 802,
+          "error": null
+        },
+        {
+          "label": "market news / context — Exa search (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.05,
+          "url": "https://api.exa.ai/search",
+          "mode": "direct",
+          "reachable": true,
+          "livePriceUsd": 0.007,
+          "withinCap": true,
+          "latencyMs": 643,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "find-twitter-influencers",
+      "rail": "mixed",
+      "status": "degraded",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
+      "steps": [
+        {
+          "label": "resolve company by name — Apollo org search (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://apollo.mpp.paywithlocus.com/apollo/org-search",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.038,
+          "withinCap": true,
+          "latencyMs": 831,
+          "error": null
+        },
+        {
+          "label": "resolve company by domain — Abstract Company Enrichment (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 630,
+          "error": "no x402 or MPP challenge detected at https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup"
+        },
+        {
+          "label": "discover curated influencer listicles — Exa search (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://exa.mpp.tempo.xyz/search",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 548,
+          "error": "no x402 or MPP challenge detected at https://exa.mpp.tempo.xyz/search"
+        },
+        {
+          "label": "expand from a strong listicle — Exa findSimilar (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://exa.mpp.tempo.xyz/findSimilar",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 549,
+          "error": "no x402 or MPP challenge detected at https://exa.mpp.tempo.xyz/findSimilar"
+        },
+        {
+          "label": "fetch Twitter profile + counts — SELAT Twitter API (x402 via Circle Gateway)",
+          "rail": "x402 via Circle Gateway",
+          "method": "GET",
+          "maxAmount": 0.1,
+          "url": "https://catalog.selat.ai/twitter/user/info?userName=examplehandle",
+          "mode": "direct",
+          "reachable": true,
+          "livePriceUsd": 0.001,
+          "withinCap": true,
+          "latencyMs": 597,
+          "error": null
+        },
+        {
+          "label": "fetch top tweets + engagement — SELAT Twitter API (x402 via Circle Gateway)",
+          "rail": "x402 via Circle Gateway",
+          "method": "GET",
+          "maxAmount": 0.1,
+          "url": "https://catalog.selat.ai/twitter/user/last_tweets?userName=examplehandle",
+          "mode": "direct",
+          "reachable": true,
+          "livePriceUsd": 0.001,
+          "withinCap": true,
+          "latencyMs": 544,
+          "error": null
+        },
+        {
+          "label": "find email by name + domain — Hunter email-finder (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.15,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.013,
+          "withinCap": true,
+          "latencyMs": 822,
+          "error": null
+        },
+        {
+          "label": "LinkedIn-to-contact (email + phone) — Clado contacts (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.5,
+          "url": "https://clado.mpp.paywithlocus.com/clado/contacts",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.043,
+          "withinCap": true,
+          "latencyMs": 806,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "gtm-enrichment-deep",
+      "rail": "MPP on Tempo",
+      "status": "ok",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
+      "steps": [
+        {
+          "label": "enrich person — Apollo (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.038,
+          "withinCap": true,
+          "latencyMs": 802,
+          "error": null
+        },
+        {
+          "label": "enrich company — Hunter (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.15,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.013,
+          "withinCap": true,
+          "latencyMs": 694,
+          "error": null
+        },
+        {
+          "label": "fallback org enrich — Apollo (MPP on Tempo) — run only if Hunter returned no funding data",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://apollo.mpp.paywithlocus.com/apollo/org-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.038,
+          "withinCap": true,
+          "latencyMs": 689,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "gtm-enrichment-smart",
+      "rail": "mixed",
+      "status": "degraded",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
+      "steps": [
+        {
+          "label": "person enrich — Apollo people-enrichment (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.038,
+          "withinCap": true,
+          "latencyMs": 699,
+          "error": null
+        },
+        {
+          "label": "person + company combined — Hunter combined-enrichment (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.25,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/combined-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.023,
+          "withinCap": true,
+          "latencyMs": 686,
+          "error": null
+        },
+        {
+          "label": "email deliverability — Hunter email-verifier (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.008,
+          "withinCap": true,
+          "latencyMs": 705,
+          "error": null
+        },
+        {
+          "label": "company brand — Abstract Company Enrichment lookup (MPP on Tempo; skip for free email)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 610,
+          "error": "no x402 or MPP challenge detected at https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup"
+        },
+        {
+          "label": "company gap-fill — Apollo org-enrichment (MPP on Tempo; only if funding missing)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://apollo.mpp.paywithlocus.com/apollo/org-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.038,
+          "withinCap": true,
+          "latencyMs": 700,
+          "error": null
+        },
+        {
+          "label": "person tie-breaker — Hunter email-enrichment (MPP on Tempo; only if sources conflict)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.15,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.013,
+          "withinCap": true,
+          "latencyMs": 782,
+          "error": null
+        },
+        {
+          "label": "company fallback — Hunter company-enrichment (MPP on Tempo; only if major gaps + >500 employees)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.15,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.013,
+          "withinCap": true,
+          "latencyMs": 703,
+          "error": null
+        },
+        {
+          "label": "social proof — SELAT Twitter user-info API (x402 via Circle Gateway; only if Twitter handle found)",
+          "rail": "x402 via Circle Gateway",
+          "method": "GET",
+          "maxAmount": 0.1,
+          "url": "https://catalog.selat.ai/twitter/user/info?userName=elonmusk",
+          "mode": "direct",
+          "reachable": true,
+          "livePriceUsd": 0.001,
+          "withinCap": true,
+          "latencyMs": 588,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "lead-enrichment",
+      "rail": "MPP on Tempo",
+      "status": "ok",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
+      "steps": [
+        {
+          "label": "find email — Hunter Email Finder (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.15,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.013,
+          "withinCap": true,
+          "latencyMs": 692,
+          "error": null
+        },
+        {
+          "label": "verify email — Hunter Email Verifier (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.008,
+          "withinCap": true,
+          "latencyMs": 687,
+          "error": null
+        },
+        {
+          "label": "enrich lead — Apollo People Enrichment (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.038,
+          "withinCap": true,
+          "latencyMs": 793,
+          "error": null
+        },
+        {
+          "label": "find phone — Clado Contacts (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.5,
+          "url": "https://clado.mpp.paywithlocus.com/clado/contacts",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.043,
+          "withinCap": true,
+          "latencyMs": 789,
+          "error": null
+        },
+        {
+          "label": "enrich company — Hunter Company Enrichment (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.15,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.013,
+          "withinCap": true,
+          "latencyMs": 694,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "perplexity-search",
+      "rail": "routed",
+      "status": "ok",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
+      "steps": [
+        {
+          "label": "web search — Perplexity /search (routed x402 via SELAT Router)",
+          "rail": "routed",
+          "method": "POST",
+          "maxAmount": 0.03,
+          "url": "https://pplx.x402.paysponge.com/search",
+          "mode": "routed-x402",
+          "reachable": true,
+          "livePriceUsd": 0.01,
+          "withinCap": true,
+          "latencyMs": 1000,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "person-lookup",
+      "rail": "MPP on Tempo",
+      "status": "down",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
+      "steps": [
+        {
+          "label": "person search — Clado (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 1,
+          "url": "https://clado.mpp.paywithlocus.com/clado/search",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 594,
+          "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/search"
+        }
+      ]
+    },
+    {
+      "name": "recent-funding-rounds",
+      "rail": "MPP on Tempo",
+      "status": "ok",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
+      "steps": [
+        {
+          "label": "recent funding-round news — Brave Search (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.4,
+          "url": "https://brave.mpp.paywithlocus.com/brave/news-search",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.035,
+          "withinCap": true,
+          "latencyMs": 800,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "sales-prospecting",
+      "rail": "MPP on Tempo",
+      "status": "degraded",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
+      "steps": [
+        {
+          "label": "all emails for domain — Hunter domain search (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 1,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/domain-search",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.013,
+          "withinCap": true,
+          "latencyMs": 723,
+          "error": null
+        },
+        {
+          "label": "find specific contact email — Hunter email finder (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.15,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.013,
+          "withinCap": true,
+          "latencyMs": 698,
+          "error": null
+        },
+        {
+          "label": "verify email deliverability — Hunter email verifier (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.008,
+          "withinCap": true,
+          "latencyMs": 696,
+          "error": null
+        },
+        {
+          "label": "enrich with company data — Abstract Company Enrichment lookup (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.1,
+          "url": "https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 600,
+          "error": "no x402 or MPP challenge detected at https://abstract-company-enrichment.mpp.paywithlocus.com/abstract-company-enrichment/lookup"
+        }
+      ]
+    },
+    {
+      "name": "scrapecreators",
+      "rail": "mixed",
+      "status": "degraded",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
+      "steps": [
+        {
+          "label": "X/Twitter profile — SELAT Twitter API (x402 via Circle Gateway)",
+          "rail": "x402 via Circle Gateway",
+          "method": "GET",
+          "maxAmount": 0.1,
+          "url": "https://catalog.selat.ai/twitter/user/info?userName=openai",
+          "mode": "direct",
+          "reachable": true,
+          "livePriceUsd": 0.001,
+          "withinCap": true,
+          "latencyMs": 725,
+          "error": null
+        },
+        {
+          "label": "X/Twitter user tweets — SELAT Twitter API (x402 via Circle Gateway)",
+          "rail": "x402 via Circle Gateway",
+          "method": "GET",
+          "maxAmount": 0.1,
+          "url": "https://catalog.selat.ai/twitter/user/last_tweets?userName=openai",
+          "mode": "direct",
+          "reachable": true,
+          "livePriceUsd": 0.001,
+          "withinCap": true,
+          "latencyMs": 535,
+          "error": null
+        },
+        {
+          "label": "X/Twitter tweet details — SELAT Twitter API (x402 via Circle Gateway)",
+          "rail": "x402 via Circle Gateway",
+          "method": "GET",
+          "maxAmount": 0.1,
+          "url": "https://catalog.selat.ai/twitter/tweets?tweet_ids=1234567890123456789",
+          "mode": "direct",
+          "reachable": true,
+          "livePriceUsd": 0.001,
+          "withinCap": true,
+          "latencyMs": 544,
+          "error": null
+        },
+        {
+          "label": "LinkedIn profile — Clado (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.15,
+          "url": "https://clado.mpp.paywithlocus.com/clado/linkedin-profile",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 601,
+          "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/linkedin-profile"
+        },
+        {
+          "label": "LinkedIn post — Clado scrape (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.25,
+          "url": "https://clado.mpp.paywithlocus.com/clado/scrape",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 616,
+          "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/scrape"
+        },
+        {
+          "label": "LinkedIn company page — Clado scrape (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.25,
+          "url": "https://clado.mpp.paywithlocus.com/clado/scrape",
+          "mode": null,
+          "reachable": false,
+          "livePriceUsd": null,
+          "withinCap": false,
+          "latencyMs": 598,
+          "error": "no x402 or MPP challenge detected at https://clado.mpp.paywithlocus.com/clado/scrape"
+        },
+        {
+          "label": "Instagram profile — StableSocial (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.75,
+          "url": "https://stablesocial.dev/api/instagram/profile",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.06,
+          "withinCap": true,
+          "latencyMs": 1035,
+          "error": null
+        },
+        {
+          "label": "Instagram profile by handle — StableSocial (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.75,
+          "url": "https://stablesocial.dev/api/instagram/profile",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.06,
+          "withinCap": true,
+          "latencyMs": 798,
+          "error": null
+        },
+        {
+          "label": "Instagram recent posts — StableSocial (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.75,
+          "url": "https://stablesocial.dev/api/instagram/posts",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.06,
+          "withinCap": true,
+          "latencyMs": 872,
+          "error": null
+        },
+        {
+          "label": "TikTok profile — StableSocial (MPP on Tempo)",
+          "rail": "MPP on Tempo",
+          "method": "POST",
+          "maxAmount": 0.75,
+          "url": "https://stablesocial.dev/api/tiktok/profile",
+          "mode": "routed-mpp",
+          "reachable": true,
+          "livePriceUsd": 0.06,
+          "withinCap": true,
+          "latencyMs": 849,
           "error": null
         },
         {
@@ -1347,7 +1347,7 @@
           "reachable": true,
           "livePriceUsd": 0.06,
           "withinCap": true,
-          "latencyMs": 757,
+          "latencyMs": 831,
           "error": null
         },
         {
@@ -1360,7 +1360,7 @@
           "reachable": true,
           "livePriceUsd": 0.06,
           "withinCap": true,
-          "latencyMs": 700,
+          "latencyMs": 845,
           "error": null
         }
       ]
@@ -1369,7 +1369,7 @@
       "name": "self-evolving-agent",
       "rail": "mixed",
       "status": "degraded",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
       "steps": [
         {
           "label": "Social alpha - Otto KOL sentiment",
@@ -1381,7 +1381,7 @@
           "reachable": true,
           "livePriceUsd": 0.003,
           "withinCap": true,
-          "latencyMs": 1557,
+          "latencyMs": 1798,
           "error": null
         },
         {
@@ -1394,7 +1394,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 721,
+          "latencyMs": 988,
           "error": "no x402 or MPP challenge detected at https://x402.ottoai.services/hyperliquid-market"
         },
         {
@@ -1407,7 +1407,7 @@
           "reachable": true,
           "livePriceUsd": 0.01,
           "withinCap": true,
-          "latencyMs": 1111,
+          "latencyMs": 1185,
           "error": null
         }
       ]
@@ -1416,7 +1416,7 @@
       "name": "social-intel",
       "rail": "mixed",
       "status": "degraded",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
       "steps": [
         {
           "label": "web context — Exa search (MPP on Tempo)",
@@ -1428,7 +1428,7 @@
           "reachable": true,
           "livePriceUsd": 0.007,
           "withinCap": true,
-          "latencyMs": 597,
+          "latencyMs": 684,
           "error": null
         },
         {
@@ -1441,7 +1441,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 2563,
+          "latencyMs": 3781,
           "error": "Cannot convert 0.016 to a BigInt"
         }
       ]
@@ -1450,7 +1450,7 @@
       "name": "twitter-research",
       "rail": "x402 via Circle Gateway",
       "status": "ok",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
       "steps": [
         {
           "label": "account profile — SELAT Twitter user/info (x402 via Circle Gateway)",
@@ -1462,7 +1462,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 472,
+          "latencyMs": 574,
           "error": null
         },
         {
@@ -1475,7 +1475,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 474,
+          "latencyMs": 536,
           "error": null
         },
         {
@@ -1488,7 +1488,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 469,
+          "latencyMs": 528,
           "error": null
         },
         {
@@ -1501,7 +1501,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 477,
+          "latencyMs": 528,
           "error": null
         },
         {
@@ -1514,7 +1514,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 458,
+          "latencyMs": 549,
           "error": null
         },
         {
@@ -1527,7 +1527,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 467,
+          "latencyMs": 535,
           "error": null
         },
         {
@@ -1540,7 +1540,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 472,
+          "latencyMs": 530,
           "error": null
         },
         {
@@ -1553,7 +1553,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 468,
+          "latencyMs": 528,
           "error": null
         },
         {
@@ -1566,7 +1566,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 459,
+          "latencyMs": 532,
           "error": null
         }
       ]
@@ -1575,7 +1575,7 @@
       "name": "vc-ai-infra-scout",
       "rail": "mixed",
       "status": "degraded",
-      "checkedAt": "2026-12-16T16:58:27.476Z",
+      "checkedAt": "2026-12-16T23:55:11.413Z",
       "steps": [
         {
           "label": "broad web discovery — Tavily advanced search for ${thesis} + startup/funding signals (x402 on Base)",
@@ -1587,7 +1587,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 2621,
+          "latencyMs": 3103,
           "error": "Cannot convert 0.016 to a BigInt"
         },
         {
@@ -1600,7 +1600,7 @@
           "reachable": true,
           "livePriceUsd": 0.01,
           "withinCap": true,
-          "latencyMs": 5209,
+          "latencyMs": 4786,
           "error": null
         },
         {
@@ -1613,7 +1613,7 @@
           "reachable": true,
           "livePriceUsd": 0.007,
           "withinCap": true,
-          "latencyMs": 574,
+          "latencyMs": 499,
           "error": null
         },
         {
@@ -1626,7 +1626,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 457,
+          "latencyMs": 586,
           "error": null
         },
         {
@@ -1639,7 +1639,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 458,
+          "latencyMs": 524,
           "error": null
         },
         {
@@ -1652,7 +1652,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 2902,
+          "latencyMs": 2938,
           "error": "Cannot convert 0.016 to a BigInt"
         },
         {
@@ -1665,7 +1665,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 517,
+          "latencyMs": 523,
           "error": null
         },
         {
@@ -1678,7 +1678,7 @@
           "reachable": true,
           "livePriceUsd": 0.005,
           "withinCap": true,
-          "latencyMs": 1068,
+          "latencyMs": 930,
           "error": null
         },
         {
@@ -1691,7 +1691,7 @@
           "reachable": true,
           "livePriceUsd": 0.038,
           "withinCap": true,
-          "latencyMs": 807,
+          "latencyMs": 692,
           "error": null
         }
       ]
